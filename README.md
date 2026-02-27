@@ -311,18 +311,5 @@ Recommendations:
 4. Run `npm install` in `backend/node-api`, `backend/ai-services`, and `frontend`.
 5. Run `npm run dev` for each service.
 
-### Contributing
 
-- Use feature branches and open PRs.
-- Include tests for any logic change and update docs when adding endpoints or prompt changes.
-
-----
-
-If you want, I can implement one of these now:
-
-- create a `.env.example` and add a short developer onboarding script,
-- scaffold `Dockerfile` + `docker-compose.yml` files and add a README section on running with Docker,
-- or add CI (GitHub Actions) + a basic Jest + Supertest scaffold for the API with one smoke test.
-
-Reply with which option you prefer and I'll implement it.
 
